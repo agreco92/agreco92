@@ -1,9 +1,8 @@
-## Hi there 👋
+## Hello there 👋
+Bioinformatician based in Heidelberg, Germany
 
+You'll mostly find companion code for publications (once they're out!), plus the spare personal projects that gets updated once in a while. 
 <!--
-**agreco92/agreco92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
